@@ -43,7 +43,6 @@ jobs:
             build-mode: none
             working-dir: ''
     permissions:
-      actions: write
       contents: read
       security-events: write
     steps:
